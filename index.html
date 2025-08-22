@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/png" href="/icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:400,500,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Bankist</title>
+  </head>
+  <body>
+    <nav class="navigation">
+      <p class="account-name">Log in to get started</p>
+      <img src="logo.png" alt="bankist logo" class="logo" />
+      <div class="login">
+        <input type="text" placeholder="USER" class="user inputs" />
+        <input type="text" placeholder="PIN" class="pin inputs" />
+        <button class="done">&rarr;</button>
+      </div>
+    </nav>
+    <main class="container hidden">
+      <div class="con">
+        <section class="section1">
+          <div class="texts">
+            <p class="current">Current balance</p>
+            <p class="his">As of 13/12/2024, 16:37</p>
+          </div>
+          <p class="total-amount">31 152,59 LE</p>
+        </section>
+        <section class="section2">
+          <div class="list">
+            <div class="movement">
+              <div class="movement-comb">
+                <p class="withdraw deposit">12 deposit</p>
+                <p class="history">today</p>
+              </div>
+              <p class="amount-money">50,00 LE</p>
+            </div>
+          </div>
+          <div class="transfer">
+            <p class="title">Transfer money</p>
+            <div class="input-area">
+              <div class="comb1">
+                <input
+                  type="text"
+                  class="operation-input tm-input transfer-input-transfer"
+                />
+                <p class="text">transfer to</p>
+              </div>
+              <div class="comb2">
+                <input
+                  type="number"
+                  class="operation-input tm-input transfer-input-amount"
+                />
+                <p class="text">amount</p>
+              </div>
+              <button class="next transfer-next">&rarr;</button>
+            </div>
+          </div>
+          <div class="loan">
+            <p class="title">request loan</p>
+            <div class="input-area">
+              <div class="comb1">
+                <input
+                  type="number"
+                  class="operation-input rl-input loan_input_amount"
+                />
+                <p class="text">amount</p>
+              </div>
+              <button class="next loan-next">&rarr;</button>
+            </div>
+          </div>
+          <div class="close">
+            <p class="title">close account</p>
+            <div class="input-area">
+              <div class="comb1">
+                <input
+                  type="text"
+                  class="operation-input ca-input cancel-input-user"
+                />
+                <p class="text">confirm user</p>
+              </div>
+              <div class="comb2">
+                <input
+                  type="text"
+                  class="operation-input ca-input cancel-input-pin"
+                />
+                <p class="text">confirm pin</p>
+              </div>
+              <button class="next cancel-next">&rarr;</button>
+            </div>
+          </div>
+          <div class="left-hand">
+            <div>
+              <span class="spans">IN</span>
+              <p class="in">30 LE</p>
+            </div>
+            <div>
+              <span class="spans">OUT</span>
+              <p class="out">30 LE</p>
+            </div>
+            <div>
+              <span class="spans">INTEREST</span>
+              <p class="interest">30 LE</p>
+            </div>
+            <button class="sort">↓ SORT</button>
+          </div>
+          <p class="timer-text">
+            You will be logged out in<span class="timer"> 09:11</span>
+          </p>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

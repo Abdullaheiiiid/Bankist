@@ -1,0 +1,343 @@
+* {
+  font-family: 'Poppins', sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-weight: 400;
+  font-size: 62.5%;
+}
+
+body {
+  color: #444;
+  background-color: #f3f3f3;
+  height: 100vh;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  padding: 2rem 2rem;
+  border-bottom: 0.1rem solid #77777750;
+}
+
+p {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-left: 2rem;
+}
+
+.logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 5.5rem;
+}
+
+.login {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.inputs {
+  width: 12rem;
+  height: 4rem;
+  text-align: center;
+  border: 0.001rem none rgba(68, 68, 68, 0.548);
+  border-radius: 100rem;
+  font-size: 1.6rem;
+  text-transform: lowercase;
+  color: rgba(68, 68, 68, 0.8);
+  transition: border 1s;
+  outline: none;
+  border: 1px solid #fff;
+  padding: 0 2rem;
+}
+
+.inputs::placeholder {
+  color: rgba(68, 68, 68, 0.562);
+}
+
+.inputs:focus {
+  outline: none;
+  border: 0.001rem solid rgba(68, 68, 68, 0.548);
+}
+
+.pin {
+  text-transform: uppercase;
+}
+
+.done {
+  font-size: 2.3rem;
+  border: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.done:focus,
+.done:hover {
+  outline: none;
+  color: #777;
+}
+
+.container {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.hidden {
+  display: none;
+  transition: all 0.5s;
+}
+
+.con {
+  width: 100rem;
+}
+
+.section1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.current {
+  text-transform: capitalize;
+  font-size: 2.3rem;
+  font-weight: 500;
+}
+
+.his {
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: rgba(119, 119, 119, 0.842);
+}
+
+.total-amount {
+  font-size: 4.5rem;
+  font-weight: 400;
+}
+
+.section2 {
+  height: 50rem;
+  margin-top: 5rem;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 0.5fr;
+  gap: 2rem;
+}
+
+.list {
+  grid-row: 1/4;
+}
+
+.transfer,
+.loan,
+.close {
+  padding: 2.5rem 3.5rem;
+  border-radius: 1rem;
+}
+
+.transfer {
+  background-image: linear-gradient(to top left, #ffb003, #ffcb03);
+}
+
+.loan {
+  background-image: linear-gradient(to top left, #39b385, #9be15d);
+}
+
+.close {
+  background-image: linear-gradient(to top left, #e52a5a, #ff585f);
+}
+
+.title {
+  font-size: 1.7rem;
+  margin: 0;
+}
+/*
+<span class="transfer-text">transfer to</span>
+            <span class="amount-text">amount</span>*/
+
+.input-area {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.text {
+  font-size: 1.3rem;
+  font-weight: 400;
+  text-transform: capitalize;
+  margin: 0;
+  margin-top: 0.5rem;
+}
+
+.comb1,
+.comb2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tm-input,
+.rl-input,
+.ca-input {
+  width: 13.5rem;
+  height: 3.2rem;
+  padding: 0 1rem;
+  text-align: center;
+  font-size: 1.5rem;
+  background-color: #ffffff83;
+  border-radius: 0.5rem;
+  border: 0;
+  transition: all 0.5s;
+}
+
+.tm-input:focus,
+.rl-input:focus,
+.ca-input:focus {
+  outline: none;
+  background-color: #ffffffcc;
+}
+
+.next {
+  font-size: 2rem;
+  border: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #f2f2f2;
+  width: 6rem;
+  height: 3.2rem;
+  border-radius: 1rem;
+}
+
+.next:focus,
+.next:hover {
+  outline: none;
+  background-color: #ffffffcc;
+}
+
+.list {
+  border-radius: 1rem;
+  overflow: scroll;
+}
+
+.movement {
+  background-color: #fff;
+  height: 7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 0.1rem solid rgba(119, 119, 119, 0.178);
+}
+.movement:first-child {
+  border-radius: 1rem 0 0 0;
+}
+
+/* class='movement-comb'
+  class='movement-type'
+  class='histoy'
+  class='amount-money' */
+.movement-comb {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: 2rem;
+}
+.withdraw {
+  background-image: linear-gradient(to top left, #e52a5a, #ff585f);
+  padding: 0.1rem 1.1rem;
+  font-size: 1.15rem;
+  color: #fff;
+  border-radius: 1000rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+.deposit {
+  background-image: linear-gradient(to top left, #39b385, #9be15d);
+  padding: 0.1rem 1.1rem;
+  font-size: 1.15rem;
+  color: #fff;
+  border-radius: 1000rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.history {
+  font-size: 1.15rem;
+  color: #777;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.amount-money {
+  font-weight: 400;
+  font-size: 1.7rem;
+  margin-right: 4rem;
+}
+
+.left-hand {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left-hand div {
+  display: flex;
+  align-items: flex-end;
+  gap: 01rem;
+}
+
+.spans {
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+.in,
+.out,
+.interest {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin: 0;
+}
+
+.in {
+  color: #63cca4;
+}
+.out {
+  color: #ff6c74;
+}
+.interest {
+  color: #63cca4;
+}
+
+.sort {
+  font-size: 1.5rem;
+  border: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 6rem;
+  height: 3.2rem;
+  border-radius: 1rem;
+  color: #444;
+}
+
+.sort:focus,
+.sort:hover {
+  outline: none;
+  color: #777;
+}
+.timer-text {
+  justify-self: end;
+  font-size: 1.35rem;
+  font-weight: 100;
+  align-self: self-end;
+  margin: 0;
+}
+.timer {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
